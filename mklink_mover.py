@@ -193,6 +193,9 @@ class MkLinkMover:
         scrollbar.pack(side="right", fill="y")
         self.log_text.configure(yscrollcommand=scrollbar.set)
 
+        # 카피라이터
+        ttk.Label(main, text="© SaRaMN_ida(망고아빠)", style="Sub.TLabel").pack(anchor="e", pady=(5, 0))
+
         # 이벤트 바인딩
         self.src_var.trace_add("write", lambda *a: self._update_preview())
         self.dst_var.trace_add("write", lambda *a: self._update_preview())
