@@ -1,6 +1,5 @@
 # Build
 build/
-dist/
 *.spec
 
 # Python
