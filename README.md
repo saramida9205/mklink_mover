@@ -60,3 +60,7 @@ pyinstaller --onefile --noconsole --name "MkLink_Mover" --uac-admin mklink_mover
 ## 라이선스
 
 MIT License
+
+---
+
+© SaRaMN_ida(망고아빠)
